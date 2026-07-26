@@ -1,0 +1,23 @@
+{
+  "name": "text-to-image-prompt-archive",
+  "version": "1.0.0",
+  "description": "Verbatim archive of 210+ text-to-image and image-to-image prompts, formulas and technique rules from 25 published libraries covering photoreal human imagery, UGC, and artistic medium transfer.",
+  "author": {
+    "name": "sanjibdas20259584-alt",
+    "email": "273544773+sanjibdas20259584-alt@users.noreply.github.com"
+  },
+  "repository": "https://github.com/sanjibdas20259584-alt/skill",
+  "homepage": "https://github.com/sanjibdas20259584-alt/skill",
+  "license": "MIT",
+  "keywords": [
+    "text-to-image",
+    "image-to-image",
+    "prompt-archive",
+    "ai-influencer",
+    "ugc",
+    "photoreal",
+    "higgsfield",
+    "midjourney",
+    "flux"
+  ]
+}
