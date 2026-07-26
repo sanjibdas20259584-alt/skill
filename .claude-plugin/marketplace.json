@@ -1,0 +1,33 @@
+{
+  "name": "text-to-image-prompt-archive-marketplace",
+  "owner": {
+    "name": "sanjibdas20259584-alt",
+    "email": "273544773+sanjibdas20259584-alt@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Marketplace for text-to-image prompt archive plugin - a verbatim archive of 210+ prompts and technique rules",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "text-to-image-prompt-archive",
+      "source": "./",
+      "description": "Verbatim archive of 210+ text-to-image and image-to-image prompts, formulas and technique rules from 25 published libraries",
+      "version": "1.0.0",
+      "author": {
+        "name": "sanjibdas20259584-alt",
+        "email": "273544773+sanjibdas20259584-alt@users.noreply.github.com"
+      },
+      "homepage": "https://github.com/sanjibdas20259584-alt/skill",
+      "repository": "https://github.com/sanjibdas20259584-alt/skill",
+      "license": "MIT",
+      "keywords": [
+        "text-to-image",
+        "image-to-image",
+        "prompt-archive",
+        "ai-influencer",
+        "ugc"
+      ]
+    }
+  ]
+}

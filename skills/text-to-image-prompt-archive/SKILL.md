@@ -12,15 +12,9 @@ description: >
   model. Use this when writing, editing, critiquing or sourcing prompts for photoreal
   human imagery, AI-character content, identity-preserving image edits, or UGC ad
   creative.
-when_to_trigger: >
-  Trigger when the user asks for an image prompt, asks to make an AI image look real or
-  "less AI", asks how to preserve a face across generations, wants a negative prompt,
-  wants a mirror selfie / UGC selfie / influencer / travel / flash / editorial-street
-  prompt, wants to restyle an existing portrait into a material or a world, wants a
-  product UGC ad brief or Seedance/Creatify script, or names any of: GPT Image 2, Nano
-  Banana 2, Higgsfield Soul 2.0, Seedance 2.0, Midjourney, Flux, Arcads, Creatify.
 license: Archive of third-party published material; see references/source-index.md for provenance.
 ---
+
 
 # Text-to-Image & Image-to-Image Prompt Archive
 
