@@ -1,7 +1,7 @@
 {
   "name": "text-to-image-prompt-archive",
-  "description": "A verbatim archive of 210+ text-to-image and image-to-image prompts, prompt formulas and technique rules, extracted from 25 published prompt libraries covering AI-influencer realism, UGC selfies, mirror selfies, flash and nightlife photography, editorial street candids, travel and vacation lifestyle, macro detail shots, streetwear/football-jersey styling, Higgsfield Soul 2.0 technical+HEX prompts, male lifestyle portraits, artistic medium transfer, and product UGC video briefs. Every prompt is stored exactly as published, tagged with its source URL, type, style category and target model. Use this when writing, editing, critiquing or sourcing prompts for photoreal human imagery, AI-character content, identity-preserving image edits, or UGC ad creative.",
-  "version": "1.0.0",
+  "description": "A verbatim archive of 210+ text-to-image and image-to-image prompts, formulas, and technique rules. Extracted from 25 libraries covering AI-influencer realism, UGC, lifestyle, and product briefs. Use for writing, editing, or sourcing prompts for photoreal human imagery and identity-preserving edits.",
+  "version": "1.0.1",
   "author": {
     "name": "Manus AI"
   }
